@@ -1,0 +1,153 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    height: 100vh;
+}
+
+.container {
+    display: flex;
+    height: 100vh;
+}
+
+/* LEFT SECTION */
+.left {
+    width: 45%;
+    background: url("wmremove-transformed.jpeg");
+background-size: cover;
+background-position: center;
+
+
+
+         color: white;
+    padding: 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+
+.left h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.left p {
+    font-size: 18px;
+}
+
+/* RIGHT SECTION */
+.right {
+    width: 55%;
+    background: #fffaf3;
+    padding: 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+
+.logo {
+    max-width: 100px;
+    width: 100%;
+    height: auto;
+}
+
+h2 {
+    font-size: 32px;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    color: #777;
+    margin-bottom: 30px;
+}
+
+label {
+    font-weight: 600;
+    margin-bottom: 6px;
+    display: block;
+}
+
+input {
+    width: 100%;
+    padding: 14px;
+    font-size: 16px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    margin-bottom: 20px;
+    background: #fff;
+    color: #000;   /* FIX for disappearing text */
+}
+
+input:focus {
+    outline: none;
+    border-color: orange;
+}
+
+.forgot {
+    text-align: right;
+    margin-bottom: 25px;
+}
+
+.forgot a {
+    color: orange;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+button {
+    background: orange;
+    color: white;
+    border: none;
+    padding: 15px;
+    font-size: 18px;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: darkorange;
+}
+
+.signup {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.signup a {
+    color: orange;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.terms {
+    margin-top: 30px;
+    font-size: 14px;
+    color: #777;
+    text-align: center;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .container {
+        flex-direction: column;
+    }
+
+    .left, .right {
+        width: 100%;
+    }
+
+    .left {
+        height: 40vh;
+    }
+}
